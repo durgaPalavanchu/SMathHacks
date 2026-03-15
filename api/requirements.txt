@@ -1,0 +1,8 @@
+flask
+flask-cors
+librosa
+scipy
+numpy
+matplotlib
+soundfile
+requests

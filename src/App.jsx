@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { bubbleTree } from './data/bubbles';
 import Bubble from './components/Bubble';
 import AIChat from './components/AIChat';
+import NoiseCancellation from './components/NoiseCancellation';
 import './index.css';
 
 const App = () => {
@@ -113,6 +114,8 @@ const App = () => {
               <div className="panel-body">
                 {activeContent.type === 'ai' ? (
                   <AIChat />
+                ) : activeContent.id === 'noise-cancellation' ? (
+                  <NoiseCancellation />
                 ) : (
                   <p>
                     {activeContent.content || "Detailed information about this specific topic."}
